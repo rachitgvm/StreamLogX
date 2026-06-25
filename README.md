@@ -278,43 +278,7 @@ http://localhost:3000
 
 ---
 
-# 📷 Screenshots
 
-## System Architecture
-
-> Add architecture screenshot here
-
----
-
-## PostgreSQL
-
-> Add PostgreSQL screenshot here
-
----
-
-## Debezium Connector
-
-> Add Debezium connector screenshot here
-
----
-
-## Kafka
-
-> Add Kafka topic screenshot here
-
----
-
-## Elasticsearch
-
-> Add Elasticsearch screenshot here
-
----
-
-## Grafana Dashboard
-
-> Add Grafana dashboard screenshot here
-
----
 
 # 📈 Future Enhancements
 
